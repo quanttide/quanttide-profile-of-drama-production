@@ -4,6 +4,7 @@
 
 ### Added
 
+- 视频改由 Git LFS 托管（`*.mp4`，`.gitattributes`）
 - 迁入《咖啡厅重逢》成片：`films/1_咖啡厅重逢_成片.mp4`（4′52″，1344×768，24fps，82 MB）
 - 素材类型分家：`shots/` 只放剪辑用镜头素材，成片单列 `films/`
 - 初始化：量潮影视制作档案仓（README、CHANGELOG、LICENSE）
